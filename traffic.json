@@ -1,0 +1,8 @@
+{"method": "GET", "url": "https://httpbin.org/get", "headers": {"User-Agent": "Traffic-Replay-Tool"}, "body": "", "timestamp": 1620000000000, "expected_status": 200}
+{"method": "POST", "url": "https://httpbin.org/post", "headers": {"Content-Type": "application/json"}, "body": "{\"key\": \"value\"}", "timestamp": 1620000001000, "expected_status": 200}
+{"method": "GET", "url": "https://httpbin.org/status/404", "headers": {}, "body": "", "timestamp": 1620000002000, "expected_status": 404}
+{"method": "PUT", "url": "https://httpbin.org/put", "headers": {"Content-Type": "application/json"}, "body": "{\"update\": true}", "timestamp": 1620000003000, "expected_status": 200}
+{"method": "DELETE", "url": "https://httpbin.org/delete", "headers": {}, "body": "", "timestamp": 1620000004000, "expected_status": 200}
+{"method": "GET", "url": "https://httpbin.org/delay/1", "headers": {}, "body": "", "timestamp": 1620000005000, "expected_status": 200}
+{"method": "GET", "url": "https://httpbin.org/status/500", "headers": {}, "body": "", "timestamp": 1620000006000, "expected_status": 500}
+{"method": "PATCH", "url": "https://httpbin.org/patch", "headers": {"Content-Type": "application/json"}, "body": "{\"patch\": \"data\"}", "timestamp": 1620000007000, "expected_status": 200}
